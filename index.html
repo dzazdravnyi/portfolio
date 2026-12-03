@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Портфолио Дениса Заздравного, продуктового и UI/UX-дизайнера.">
+  <title>Денис Заздравный · Product Designer</title>
+  <link rel="preload" href="./assets/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/Handjet.ttf" as="font" type="font/ttf" crossorigin>
+  <script>
+    document.documentElement.classList.add('fonts-pending');
+    const fontGateDeadline = new Promise(resolve => {
+      setTimeout(() => {
+        document.documentElement.classList.remove('fonts-pending');
+        resolve();
+      }, 3000);
+    });
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <svg class="crt-distortion-filter" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="crt-distortion" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#808080" result="neutral"/>
+      <feFlood x="0" flood-color="#bd8080" result="upper"/>
+      <feFlood x="0" flood-color="#eb8080" result="center"/>
+      <feFlood x="0" flood-color="#4e8080" result="lower"/>
+      <feMerge result="band">
+        <feMergeNode in="neutral"/>
+        <feMergeNode in="upper"/>
+        <feMergeNode in="center"/>
+        <feMergeNode in="lower"/>
+      </feMerge>
+      <feDisplacementMap in="SourceGraphic" in2="band" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+  <main class="monitor">
+    <div class="screen">
+      <nav class="tabs" role="tablist" aria-label="Разделы портфолио">
+        <button type="button" role="tab" id="tab-profile" aria-controls="profile" aria-selected="true"><span>Профиль</span></button>
+        <button type="button" role="tab" id="tab-portfolio" aria-controls="portfolio" aria-selected="false" tabindex="-1"><span>Портфолио</span></button>
+        <button type="button" role="tab" id="tab-experience" aria-controls="experience" aria-selected="false" tabindex="-1"><span>Опыт</span></button>
+        <button type="button" role="tab" id="tab-skills" aria-controls="skills" aria-selected="false" tabindex="-1"><span>Скиллы</span></button>
+      </nav>
+
+      <section class="profile" role="tabpanel" id="profile" aria-labelledby="tab-profile" tabindex="0">
+        <article class="panel bio">
+          <header class="bio-header">
+            <h1>Денис Заздравный</h1>
+            <dl class="facts">
+              <div><dt>ROLE<span class="fact-separator" aria-hidden="true">:</span></dt><dd>Ui/Ux-designer, Product Designer</dd></div>
+              <div><dt>LOCATION<span class="fact-separator" aria-hidden="true">:</span></dt><dd>RU · Ставрополь · Готов к удаленке</dd></div>
+              <div><dt>UPTIME<span class="fact-separator" aria-hidden="true">:</span></dt><dd>26 лет</dd></div>
+              <div><dt>EXP<span class="fact-separator" aria-hidden="true">:</span></dt><dd>3 года</dd></div>
+            </dl>
+          </header>
+          <section class="about" aria-labelledby="about-title">
+            <h2 id="about-title">&gt; ABOUT</h2>
+            <ul>
+              <li>[OK] Делаю продукт от идеи до прода в одиночку: бэкенд, инфраструктура,<br class="desktop-break">
+                при необходимости — фронт.</li>
+              <li>[OK] Проектирую под реальную нагрузку: миллионы пользователей и<br class="desktop-break">
+                пиковый трафик.</li>
+              <li>[OK] Сильная сторона — высоконагруженный бэкенд и распределённые<br class="desktop-break">
+                системы на Go.</li>
+              <li>[<span class="alert">!</span>] Сложные задачи беру охотнее — но любую доведу до конца.</li>
+            </ul>
+          </section>
+        </article>
+        <figure class="panel photo">
+          <figcaption>&gt; PHOTO</figcaption>
+          <div class="portrait-stage">
+            <img class="portrait" src="assets/profile-portrait.png" width="802" height="802" alt="Портрет Дениса Заздравного">
+          </div>
+        </figure>
+      </section>
+
+      <section class="skills profile" role="tabpanel" id="skills" aria-labelledby="tab-skills" tabindex="0" hidden>
+        <div class="panel skills-bands">
+          <section class="skills-band" aria-labelledby="skills-group-1">
+            <h2 id="skills-group-1">&gt; Дизайн-система и Ui:</h2>
+            <ul class="skills-items">
+              <li>Variables</li>
+              <li>Variants</li>
+              <li>Material Design</li>
+              <li>Human Interface Guidelines</li>
+            </ul>
+          </section>
+          <section class="skills-band" aria-labelledby="skills-group-2">
+            <h2 id="skills-group-2">&gt; Инструменты:</h2>
+            <ul class="skills-items">
+              <li>Figma</li>
+              <li>Notion</li>
+              <li>Miro</li>
+              <li>Jira</li>
+              <li>Magnific</li>
+              <li>Adobe Suite</li>
+              <li>Webflow, Framer</li>
+              <li>ChatGPT</li>
+              <li>Codex</li>
+              <li>Nano Banana</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Vibe Coding</li>
+            </ul>
+          </section>
+          <section class="skills-band" aria-labelledby="skills-group-3">
+            <h2 id="skills-group-3">&gt; Продуктовый дизайн:</h2>
+            <ul class="skills-items">
+              <li>UX-исследование</li>
+              <li>UX-тестирование</li>
+              <li>Jobs-to-be-Done (JTBD)</li>
+              <li>CJM</li>
+              <li>user flow</li>
+              <li>user stories</li>
+              <li>Юзабилити тестирование</li>
+              <li>Mindmaps</li>
+              <li>Продуктовые метрики (DAU, MAU, ROI, ARPPU и др.)</li>
+            </ul>
+          </section>
+        </div>
+        <section class="panel skills-random" aria-labelledby="skills-random-title">
+          <div class="skills-result">
+            <h2 id="skills-random-title">&gt; RANDOM SKILL</h2>
+            <output for="skills-run" aria-atomic="true"><span class="skill-text"></span><span class="skill-caret" aria-hidden="true"></span></output>
+          </div>
+          <ul class="skill-history" aria-label="Ранее выданные скиллы" tabindex="0" hidden></ul>
+          <button class="skills-run" type="button" id="skills-run">
+            <span>РАНДОМНЫЙ СКИЛЛ</span>
+            <span aria-hidden="true">[ RUN ]</span>
+          </button>
+        </section>
+      </section>
+      <section class="profile experience" role="tabpanel" id="experience" aria-labelledby="tab-experience" tabindex="0" hidden>
+        <div class="panel experience-employers">
+          <div class="portfolio-groups">
+            <section aria-labelledby="experience-employers-title">
+              <header class="experience-heading">
+                <h2 id="experience-employers-title">&gt; Места работы</h2>
+                <p>2 года 11 месяцев</p>
+              </header>
+              <ul class="portfolio-list">
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="true" aria-controls="experience-sber">
+                    <span>
+                      <strong class="portfolio-card-title" id="experience-sber-title">СберСтрахование жизни</strong>
+                      <span class="portfolio-card-description"><time datetime="2026-04">Апрель 2026</time> – <time datetime="2026-10">октябрь 2026</time></span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="false" aria-controls="experience-div">
+                    <span>
+                      <strong class="portfolio-card-title" id="experience-div-title">div.</strong>
+                      <span class="portfolio-card-description"><time datetime="2024-08">Август 2024</time> – <time datetime="2026-02">февраль 2026</time></span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="false" aria-controls="experience-mnr">
+                    <span>
+                      <strong class="portfolio-card-title" id="experience-mnr-title">МНР</strong>
+                      <span class="portfolio-card-description"><time datetime="2023-09">Сентябрь 2023</time> – <time datetime="2024-08">август 2024</time></span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+        <section class="panel experience-details" aria-labelledby="experience-details-title" aria-live="polite">
+          <h2 id="experience-details-title">&gt; RESULT</h2>
+          <article class="experience-entry" id="experience-sber" aria-labelledby="experience-sber-title">
+            <p class="experience-role">Продуктовый дизайнер</p>
+            <ul>
+              <li>Спроектировал логику и сценарии раздела «Планирование» в приложении страхования жизни. Удержание выросло на <strong>6%</strong>, вовлечённость — на <strong>12%</strong>;</li>
+              <li>Стандартизировал компоненты, сократил дублирование и упростил передачу макетов в разработку;</li>
+              <li>Разработал анимацию входа с тактильной обратной связью;</li>
+              <li>Подготовил визуальные материалы в стиле бренда приложения.</li>
+            </ul>
+          </article>
+          <article class="experience-entry" id="experience-div" aria-labelledby="experience-div-title" hidden>
+            <p class="experience-role">Продуктовый дизайнер</p>
+            <ul>
+              <li>Спроектировал аналитическую сводку для SaaS-сервиса учёта запчастей на сельхозпредприятии. Сводка объединила данные из разных разделов продукта;</li>
+              <li>После внедрения сводки число негативных обращений снизилось на <strong>16%</strong>, скорость анализа данных выросла на <strong>64%</strong>, а скорость принятия решений — на <strong>32%</strong>;</li>
+              <li>Спроектировал сценарии отмены совместных поездок для водителя и пассажира с учётом статуса поездки, условий отмены и альтернативных сценариев;</li>
+              <li>Стандартизировал дизайн-систему для единообразия интерфейсов.</li>
+            </ul>
+          </article>
+          <article class="experience-entry" id="experience-mnr" aria-labelledby="experience-mnr-title" hidden>
+            <p class="experience-role">UI/UX-дизайнер</p>
+            <ul>
+              <li>Проектировал интерфейсы для B2C-проектов;</li>
+              <li>Создавал 3D-изображения и анимации в Blender;</li>
+              <li>Собирал UI-киты и работал с небольшими дизайн-системами;</li>
+              <li>Создавал интерактивные прототипы в Figma и работал с no-code-сервисами.</li>
+            </ul>
+          </article>
+        </section>
+      </section>
+      <section class="profile portfolio" role="tabpanel" id="portfolio" aria-labelledby="tab-portfolio" tabindex="0" hidden>
+        <div class="panel portfolio-projects">
+          <div class="portfolio-groups">
+            <section aria-labelledby="portfolio-product-title">
+              <h2 id="portfolio-product-title">&gt; Продуктовый дизайн</h2>
+              <ul class="portfolio-list">
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="false" aria-controls="portfolio-result" data-case="sber">
+                    <span>
+                      <strong class="portfolio-card-title">СберСтрахование жизни</strong>
+                      <span class="portfolio-card-description">Мобильное приложение</span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="false" aria-controls="portfolio-result" data-case="luna" data-case-url="https://zazdravnyi.framer.website/luna">
+                    <span>
+                      <strong class="portfolio-card-title">Luna</strong>
+                      <span class="portfolio-card-description">SaaS-приложение</span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="false" aria-controls="portfolio-result" data-case="travelman">
+                    <span>
+                      <strong class="portfolio-card-title">Travelman</strong>
+                      <span class="portfolio-card-description">p2p мобильное приложение</span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+              </ul>
+            </section>
+            <section aria-labelledby="portfolio-ui-ux-title">
+              <h2 id="portfolio-ui-ux-title">&gt; UI/UX-дизайн</h2>
+              <ul class="portfolio-list">
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="false" aria-controls="portfolio-result" data-case="geartone">
+                    <span>
+                      <strong class="portfolio-card-title">Geartone</strong>
+                      <span class="portfolio-card-description">e-commerce пэт-проект</span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="false" aria-controls="portfolio-result" data-case="smartbitfit">
+                    <span>
+                      <strong class="portfolio-card-title">SmartBitFit</strong>
+                      <span class="portfolio-card-description">Промосайт</span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="portfolio-card" type="button" aria-pressed="false" aria-controls="portfolio-result" data-case="dsm">
+                    <span>
+                      <strong class="portfolio-card-title">DSM Group</strong>
+                      <span class="portfolio-card-description">Корпоративный сайт</span>
+                    </span>
+                    <span class="run-label" aria-hidden="true">[ RUN ]</span>
+                  </button>
+                </li>
+              </ul>
+            </section>
+          </div>
+          <button class="skills-run portfolio-add" type="button" disabled>
+            <span>ДОБАВИТЬ</span>
+            <span class="run-label" aria-hidden="true">[ RUN ]</span>
+          </button>
+        </div>
+        <section class="panel portfolio-preview" aria-labelledby="portfolio-result-title" tabindex="0">
+          <h2 id="portfolio-result-title">&gt; RESULT</h2>
+          <div id="portfolio-result" aria-live="polite" aria-atomic="true">
+            <ul class="case-gallery" data-case-gallery="sber" aria-label="Кейсы СберСтрахования жизни" hidden>
+              <li class="case-card">
+                <div class="sber-cover">
+                  <img class="case-card-cover" src="assets/sber/planning.jpg" srcset="assets/sber/planning.png 721w, assets/sber/planning.jpg 2161w" sizes="(max-width: 760px) 100vw, 57vw" width="2161" height="963" alt="Два экрана приложения для просмотра и настройки расписания">
+                </div>
+                <form class="case-access-form" id="sber-planning-access" data-protected-case="sber-planning" aria-labelledby="sber-planning-title" novalidate hidden>
+                  <input type="password" inputmode="numeric" autocomplete="off" placeholder="Введите пароль" aria-label="Пароль из четырёх цифр" required>
+                  <button class="case-access-visibility" type="button" aria-label="Показать пароль">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z" />
+                      <circle cx="12" cy="12" r="2.5" />
+                      <path class="case-access-visibility-slash" d="m4 4 16 16" />
+                    </svg>
+                  </button>
+                  <button class="case-access-submit" type="submit" aria-label="Открыть кейс">→</button>
+                </form>
+                <div class="case-card-caption">
+                  <div>
+                    <h3 id="sber-planning-title">Создание функционала планирование</h3>
+                    <p>Повышаем engagement на 32%</p>
+                  </div>
+                  <button class="case-card-unlock" type="button" aria-label="Ввод пароля" aria-describedby="sber-planning-title" aria-controls="sber-planning-access" aria-expanded="false">
+                    <img src="assets/sber/lock.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </li>
+              <li class="case-card">
+                <div class="sber-cover">
+                  <img class="case-card-cover" src="assets/sber/redesign.jpg" srcset="assets/sber/redesign.png 721w, assets/sber/redesign.jpg 2161w" sizes="(max-width: 760px) 100vw, 57vw" width="2161" height="963" alt="Три варианта экрана входа в приложение">
+                </div>
+                <form class="case-access-form" id="sber-redesign-access" data-protected-case="sber-redesign" aria-labelledby="sber-redesign-title" novalidate hidden>
+                  <input type="password" inputmode="numeric" autocomplete="off" placeholder="Введите пароль" aria-label="Пароль из четырёх цифр" required>
+                  <button class="case-access-visibility" type="button" aria-label="Показать пароль">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z" />
+                      <circle cx="12" cy="12" r="2.5" />
+                      <path class="case-access-visibility-slash" d="m4 4 16 16" />
+                    </svg>
+                  </button>
+                  <button class="case-access-submit" type="submit" aria-label="Открыть кейс">→</button>
+                </form>
+                <div class="case-card-caption">
+                  <div>
+                    <h3 id="sber-redesign-title">Редизайн приложения</h3>
+                    <p>Как удаление из сторов дало толчок для буста retention на 25%</p>
+                  </div>
+                  <button class="case-card-unlock" type="button" aria-label="Ввод пароля" aria-describedby="sber-redesign-title" aria-controls="sber-redesign-access" aria-expanded="false">
+                    <img src="assets/sber/lock.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </li>
+            </ul>
+            <ul class="case-gallery" data-case-gallery="travelman" aria-label="Кейсы Travelman" hidden>
+              <li class="case-card">
+                <div class="travelman-cover">
+                  <img class="case-card-cover" src="assets/travelman/planning.jpg" loading="lazy" width="2161" height="963" alt="Два экрана Travelman с расписанием и карточками запланированных поездок">
+                </div>
+                <form class="case-access-form" id="travelman-planning-access" data-protected-case="travelman-planning" aria-labelledby="travelman-planning-title" novalidate hidden>
+                  <input type="password" inputmode="numeric" autocomplete="off" placeholder="Введите пароль" aria-label="Пароль из четырёх цифр" required>
+                  <button class="case-access-visibility" type="button" aria-label="Показать пароль">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z" />
+                      <circle cx="12" cy="12" r="2.5" />
+                      <path class="case-access-visibility-slash" d="m4 4 16 16" />
+                    </svg>
+                  </button>
+                  <button class="case-access-submit" type="submit" aria-label="Открыть кейс">→</button>
+                </form>
+                <div class="case-card-caption">
+                  <div>
+                    <h3 id="travelman-planning-title">Функционал планирования поездок</h3>
+                    <p>Добавление функции повысило engagement на 24%</p>
+                  </div>
+                  <button class="case-card-unlock" type="button" aria-label="Ввод пароля" aria-describedby="travelman-planning-title" aria-controls="travelman-planning-access" aria-expanded="false">
+                    <img src="assets/sber/lock.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </li>
+              <li class="case-card">
+                <div class="travelman-cover">
+                  <img class="case-card-cover" src="assets/travelman/cancellation.jpg" loading="lazy" width="2161" height="963" alt="Экраны отмены поездки со стороны пассажира и водителя">
+                </div>
+                <form class="case-access-form" id="travelman-cancellation-access" data-protected-case="travelman-cancellation" aria-labelledby="travelman-cancellation-title" novalidate hidden>
+                  <input type="password" inputmode="numeric" autocomplete="off" placeholder="Введите пароль" aria-label="Пароль из четырёх цифр" required>
+                  <button class="case-access-visibility" type="button" aria-label="Показать пароль">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z" />
+                      <circle cx="12" cy="12" r="2.5" />
+                      <path class="case-access-visibility-slash" d="m4 4 16 16" />
+                    </svg>
+                  </button>
+                  <button class="case-access-submit" type="submit" aria-label="Открыть кейс">→</button>
+                </form>
+                <div class="case-card-caption">
+                  <div>
+                    <h3 id="travelman-cancellation-title">Функционал отмены</h3>
+                    <p>Проработка корнер-кейсов и успешный запуск</p>
+                  </div>
+                  <button class="case-card-unlock" type="button" aria-label="Ввод пароля" aria-describedby="travelman-cancellation-title" aria-controls="travelman-cancellation-access" aria-expanded="false">
+                    <img src="assets/sber/lock.svg" width="16" height="16" alt="">
+                  </button>
+                </div>
+              </li>
+            </ul>
+            <ul class="case-gallery" data-case-gallery="geartone" aria-label="Кейсы Geartone" hidden>
+              <li class="case-card">
+                <div class="geartone-cover">
+                  <img class="case-card-cover" src="assets/geartone/store.jpg" loading="lazy" width="2161" height="964" alt="Мобильная витрина виниловых проигрывателей Geartone">
+                </div>
+                <div class="case-card-caption">
+                  <div>
+                    <h3>Пэт-проект для проработки скиллов</h3>
+                    <p>Десятки товаров и сотни генераций</p>
+                  </div>
+                  <a class="run-label case-card-link" href="https://dprofile.ru/case/125519/geartone-internet-magazin" target="_blank" rel="noopener" aria-label="Открыть кейс Geartone на Dprofile в новой вкладке">[ RUN ]</a>
+                </div>
+              </li>
+            </ul>
+            <ul class="case-gallery" data-case-gallery="smartbitfit" aria-label="Кейс SmartBitFit" hidden>
+              <li class="case-card">
+                <img class="case-card-cover" src="assets/smartbitfit/cover.avif" loading="lazy" decoding="async" width="3676" height="1358" alt="Обложка проекта SmartBitFit">
+                <div class="case-card-caption">
+                  <div>
+                    <h3>Многостраничный промосайт</h3>
+                    <p>Промо для линейки батончиков SmartBitFit</p>
+                  </div>
+                  <a class="run-label case-card-link" href="https://smartbitbar.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт проекта SmartBitFit в новой вкладке">[ RUN ]</a>
+                </div>
+              </li>
+            </ul>
+            <ul class="case-gallery" data-case-gallery="dsm" aria-label="Кейс DSM Group" hidden>
+              <li class="case-card">
+                <div class="dsm-cover">
+                  <img class="case-card-cover" src="assets/dsm/cover.png" loading="lazy" decoding="async" width="2172" height="724" alt="Главная страница DSM MICE на экране планшета">
+                </div>
+                <div class="case-card-caption">
+                  <div>
+                    <h3>Сайт DSM MICE</h3>
+                    <p>Креативные и деловые мероприятия под ключ</p>
+                  </div>
+                  <a class="run-label case-card-link" href="https://mice.dsm.ru/" target="_blank" rel="noopener" aria-label="Открыть сайт DSM MICE в новой вкладке">[ RUN ]</a>
+                </div>
+              </li>
+            </ul>
+            <div class="portfolio-case" hidden>
+              <h3></h3>
+              <p></p>
+              <div class="luna-details" hidden>
+                <figure class="luna-media">
+                  <img src="assets/luna/overview.avif" width="2048" height="1276" loading="lazy" decoding="async" alt="Экран аналитики Luna на ноутбуке">
+                </figure>
+                <section>
+                  <h4>Интро</h4>
+                  <dl class="luna-facts">
+                    <div><dt>Роль</dt><dd>Product Designer</dd></div>
+                    <div><dt>Команда</dt><dd>Product Designer, PO, PM</dd></div>
+                    <div><dt>Год</dt><dd>2025</dd></div>
+                    <div><dt>Пользователи</dt><dd>5 000+</dd></div>
+                  </dl>
+                  <p>Спроектировал и довёл до реализации аналитику, которая объединяет данные из разных разделов Luna. Пользователи могут быстрее оценивать состояние техники, замечать отклонения и принимать решения.</p>
+                  <dl class="luna-metrics" aria-label="Показатели из опубликованного кейса">
+                    <div><dt>Обращения в поддержку</dt><dd>−16%</dd></div>
+                    <div><dt>Скорость постановки задач</dt><dd>+32%</dd></div>
+                  </dl>
+                </section>
+                <section>
+                  <h4>Проблема</h4>
+                  <p>После запуска MVP выяснилось, что анализировать данные в приложении сложно. Пользователи переходили между разделами, вручную собирали показатели и сопоставляли их. Из-за этого было трудно быстро понять, где требуется внимание.</p>
+                </section>
+                <section>
+                  <h4>Задача</h4>
+                  <p>Упростить работу с аналитикой. Пользователю нужен сценарий, в котором он может найти важный показатель, разобраться в причине отклонения и перейти к действию.</p>
+                </section>
+                <section>
+                  <h4>Исследование</h4>
+                  <p>Провёл 10 глубинных интервью с представителями ключевых групп пользователей и определил, какие показатели им нужны в трёх направлениях.</p>
+                  <dl class="luna-research">
+                    <div><dt>Гараж</dt><dd>Текущий статус техники, просроченные ремонты и техническое обслуживание.</dd></div>
+                    <div><dt>Склад</dt><dd>Минимальные остатки, неликвиды и затраты с начала года. Последнего показателя в MVP не было.</dd></div>
+                    <div><dt>Поставщики</dt><dd>Воронка закупок.</dd></div>
+                  </dl>
+                  <figure class="luna-media">
+                    <img src="assets/luna/research-1.avif" width="1024" height="655" loading="lazy" decoding="async" alt="Текущий статус в карточке техники">
+                    <figcaption>Текущий статус техники</figcaption>
+                  </figure>
+                  <figure class="luna-media">
+                    <img src="assets/luna/research-2.avif" width="1024" height="655" loading="lazy" decoding="async" alt="Таблица позиций, достигших минимального остатка">
+                    <figcaption>Минимальный остаток</figcaption>
+                  </figure>
+                  <figure class="luna-media">
+                    <img src="assets/luna/research-3.webp" width="1024" height="655" loading="lazy" decoding="async" alt="Доска заявок на закупку в Luna">
+                    <figcaption>Воронка закупок</figcaption>
+                  </figure>
+                </section>
+                <section>
+                  <h4>Гипотезы</h4>
+                  <ol>
+                    <li>Добавить аналитику в существующие разделы. Пользователь видит показатели в контексте текущей работы.</li>
+                    <li>Создать единое аналитическое пространство. Пользователь получает общую картину по нескольким направлениям на одном экране.</li>
+                  </ol>
+                </section>
+                <section>
+                  <h4>Решение</h4>
+                  <p>Сравнил подходы на основном сценарии: быстро оценить несколько направлений и определить, где требуется внимание.</p>
+                  <table class="luna-comparison">
+                    <thead>
+                      <tr><th scope="col">Критерий</th><th scope="col">Внутри разделов</th><th scope="col">Единый экран</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><th scope="row">Общий обзор</th><td>Нужно перейти между разделами</td><td>Все направления на одном экране</td></tr>
+                      <tr><th scope="row">Детальный анализ</th><td>Данные сразу в контексте раздела</td><td>К деталям ведёт отдельный переход</td></tr>
+                      <tr><th scope="row">Сопоставление</th><td>Пользователь сравнивает вручную</td><td>Показатели расположены рядом</td></tr>
+                    </tbody>
+                  </table>
+                  <p>Выбрал единое аналитическое пространство с переходом от сводных показателей к подробным данным.</p>
+                  <figure class="luna-media">
+                    <img src="assets/luna/analytics.avif" width="2048" height="1156" loading="lazy" decoding="async" alt="Итоговый экран аналитики Luna с показателями техники, склада и закупок">
+                    <figcaption>Единый экран аналитики Luna</figcaption>
+                  </figure>
+                </section>
+                <section>
+                  <h4>Итог</h4>
+                  <p>Спроектировал и довёл до реализации единый экран аналитики. С него пользователи могут увидеть отклонение, перейти к подробностям и поставить задачу прямо из раздела аналитики.</p>
+                  <figure class="luna-media">
+                    <figcaption id="luna-video-maintenance">Гараж · Техническое обслуживание</figcaption>
+                    <video controls muted playsinline preload="none" aria-labelledby="luna-video-maintenance" src="https://framerusercontent.com/assets/S4jOOdKo5iFjFjDEgew9IkV4wM.mp4"></video>
+                  </figure>
+                  <figure class="luna-media">
+                    <figcaption id="luna-video-stock">Склад · Минимальный остаток</figcaption>
+                    <video controls muted playsinline preload="none" aria-labelledby="luna-video-stock" src="https://framerusercontent.com/assets/SXTJ4CWIa3drMoKBFaqs9wtBU90.mp4"></video>
+                  </figure>
+                  <figure class="luna-media">
+                    <figcaption id="luna-video-surplus">Склад · Неликвиды</figcaption>
+                    <video controls muted playsinline preload="none" aria-labelledby="luna-video-surplus" src="https://framerusercontent.com/assets/JsqxOABtBla0lqgLA5oCRahHCRI.mp4"></video>
+                  </figure>
+                  <p>Раньше анализ начинался с поиска данных по разделам. Теперь пользователь проходит весь путь от сигнала на сводном экране до действия в одном сценарии.</p>
+                </section>
+              </div>
+              <a hidden>Открыть кейс</a>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+    <div class="crt-noise" aria-hidden="true"></div>
+    <div class="crt-interference" aria-hidden="true"></div>
+  </main>
+  <div class="crt-cursor" aria-hidden="true" hidden></div>
+</body>
+</html>
