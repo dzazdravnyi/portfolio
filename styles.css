@@ -274,13 +274,21 @@ h1 {
 
 .facts {
   display: grid;
-  row-gap: 8px;
+  row-gap: 4px;
   padding-top: 12px;
   border-top: 1px solid var(--divider);
 }
-.facts div { display: grid; grid-template-columns: 80px minmax(0, 1fr); }
-.facts dt { position: relative; color: var(--label); }
-.fact-separator { position: absolute; left: 72px; }
+.facts div {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  column-gap: 8px;
+}
+
+.facts dt {
+  display: flex;
+  justify-content: space-between;
+  color: var(--label);
+}
 .facts dd { overflow-wrap: anywhere; }
 
 h2, figcaption {
@@ -1010,7 +1018,7 @@ h2, figcaption {
   .profile { gap: 10px; }
   .panel { --panel-padding-block: 8px; }
   .bio, .bio-header, .photo { gap: 8px; }
-  .facts { padding-top: 6px; }
+  .facts { row-gap: 2px; padding-top: 6px; }
   .about h2 { margin-bottom: 6px; }
   .about ul { line-height: 1.33; }
 }
