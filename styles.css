@@ -274,7 +274,7 @@ h1 {
 
 .facts {
   display: grid;
-  gap: 4px;
+  row-gap: 8px;
   padding-top: 12px;
   border-top: 1px solid var(--divider);
 }
@@ -1010,7 +1010,7 @@ h2, figcaption {
   .profile { gap: 10px; }
   .panel { --panel-padding-block: 8px; }
   .bio, .bio-header, .photo { gap: 8px; }
-  .facts { gap: 2px; padding-top: 6px; }
+  .facts { padding-top: 6px; }
   .about h2 { margin-bottom: 6px; }
   .about ul { line-height: 1.33; }
 }
