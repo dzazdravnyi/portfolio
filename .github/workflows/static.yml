@@ -28,7 +28,7 @@ jobs:
       - name: Prepare site files
         run: |
           mkdir site
-          cp index.html main.js styles.css site/
+          cp index.html main.js styles.css photo.png site/
           unzip -q site-assets.zip -d site/
       - uses: actions/upload-pages-artifact@v3
         with:
