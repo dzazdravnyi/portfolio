@@ -360,8 +360,6 @@ h2, figcaption {
 .portfolio-projects {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
 }
 
 .portfolio-groups,
@@ -435,7 +433,6 @@ h2, figcaption {
 
 .portfolio-card:is(:hover, :focus-visible, [aria-pressed="true"]) .run-label,
 .case-card:is(:hover, :has(:focus-visible)) .run-label { color: var(--mint); }
-.portfolio-add:disabled { cursor: default; }
 .portfolio-preview { position: relative; overflow-y: auto; }
 .portfolio-preview :is(img, video) {
   position: relative;
@@ -967,7 +964,7 @@ h2, figcaption {
   .profile.portfolio:has(.case-gallery:not([hidden])) {
     grid-template-rows: minmax(0, 1fr) minmax(0, 3fr);
   }
-  .portfolio-projects, .portfolio-list { gap: 8px; }
+  .portfolio-list { gap: 8px; }
   .portfolio-groups { row-gap: 16px; }
   .portfolio-groups h2 { margin-bottom: 8px; }
   .experience-heading { margin-bottom: 8px; }
