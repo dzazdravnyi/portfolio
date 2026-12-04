@@ -299,7 +299,13 @@ h2, figcaption {
 
 .about, .secondary { color: var(--copy); }
 .about h2 { margin-bottom: 12px; }
-.about ul { padding: 0; list-style: none; line-height: 21.55px; }
+.about ul {
+  display: grid;
+  gap: 4px;
+  padding: 0;
+  list-style: none;
+  line-height: 21.55px;
+}
 .alert { color: #ff2d55; }
 
 .photo {
