@@ -89,7 +89,7 @@ function introducePanel(panel) {
   if (!introMotion.matches || !panel.animate) return;
 
   const elements = panel.querySelectorAll(
-    'h1, h2, dt, dd, p, li:not(.portfolio-list li, .case-card), figcaption, .case-card-caption h3, .portrait, output, .skills-run > span, .portfolio-card-title, .portfolio-card-description, .portfolio-card .run-label',
+    'h1, h2, dt, dd, p, li:not(.portfolio-list li, .case-card), figcaption, .case-card-caption h3, .experience-entry h3, .portrait, output, .skills-run > span, .portfolio-card-title, .portfolio-card-description, .portfolio-card .run-label',
   );
   panelIntro = Array.from(elements, (element, index) => revealText(element, 60 + Math.min(index * 17, 240)));
 }
