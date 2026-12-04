@@ -372,6 +372,11 @@ h2, figcaption {
   font-weight: 400;
 }
 
+.experience-group {
+  display: grid;
+  gap: 8px;
+}
+
 .experience-entry ul {
   display: grid;
   gap: 4px;
@@ -382,18 +387,6 @@ h2, figcaption {
 .experience-entry strong { color: var(--mint); }
 
 @media (min-width: 761px) and (min-height: 651px) {
-  .screen:has(#tab-experience[aria-selected="true"]) { gap: 22px; }
-
-  .tabs:has(#tab-experience[aria-selected="true"]) button {
-    min-height: 32px;
-    letter-spacing: .87px;
-  }
-
-  .tabs:has(#tab-experience[aria-selected="true"]) button:not(#tab-experience) {
-    font-size: 12.18px;
-    font-weight: 700;
-  }
-
   .experience .portfolio-card {
     min-height: 76px;
     padding-block: 16px 8px;
