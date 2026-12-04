@@ -668,6 +668,42 @@ h2, figcaption {
   transform: translate(-50%, -41.5%);
 }
 
+@media (1280px <= width < 1920px) {
+  .portfolio .portfolio-groups {
+    padding-inline-end: 8px;
+  }
+
+  .case-gallery:has(> .case-card:only-child) {
+    grid-template-rows: minmax(0, 1fr);
+  }
+
+  .case-card .case-card-cover {
+    object-fit: cover;
+  }
+
+  .travelman-cover {
+    overflow: clip;
+  }
+
+  .travelman-cover .case-card-cover {
+    /* Keep the phone outlines aligned with the source image as it scales. */
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: max(100cqw, calc(100cqh * 2161 / 963));
+    transform: translate(-50%, -50%);
+  }
+
+  .geartone-cover .case-card-cover {
+    width: 100%;
+    mask-image: none;
+  }
+
+  .dsm-cover .case-card-cover {
+    /* The 3:1 source needs extra height above the tablet's center at 41.5%. */
+    width: max(100cqw, calc(300cqh / .83));
+  }
+}
+
 .case-card-caption {
   display: flex;
   align-items: center;
